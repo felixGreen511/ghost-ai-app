@@ -19,7 +19,8 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "class-variance-authority": ["./lib/class-variance-authority"]
     }
   },
   "include": [
